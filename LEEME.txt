@@ -1,0 +1,7 @@
+VALDEZ PERFUMERÍA
+Abrí index.html o subí el contenido de esta carpeta al directorio público del hosting o GitHub Pages. No requiere instalación.
+En config.js completá la cadena vacía con el teléfono internacional de WhatsApp, solo dígitos, sin +, espacios ni guiones. Si queda vacía se muestra Copiar pedido. El cliente confirma el envío desde WhatsApp.
+El carrito y los favoritos se guardan en el navegador. No hay cobro, inventario ni registro de pedidos en un servidor.
+Para editar las fichas usá productos.js. Cada i corresponde al archivo transparente assets/i.webp y cada f a la foto de grupo assets/f seguido de su número. Conservá los identificadores.
+Revisá Referencias.txt y contrastá los tamaños, etiquetas y disponibilidad con la farmacia antes de publicar. Podés dejar ambos TXT fuera del sitio público.
+El logo está en Valdez.svg (vector) y Valdez.png (transparente).

@@ -1,0 +1,15 @@
+<!doctype html>
+<html lang="es-AR"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Valdez Perfumería · Catálogo digital</title><meta name="description" content="Explorá productos de cuidado solar, corporal y capilar en Valdez Perfumería. Armá tu pedido y consultá disponibilidad."><link rel="icon" href="Valdez.svg"><link rel="stylesheet" href="estilo.css"></head>
+<body id="inicio"><header><div class="wrap bar"><button id="menu" aria-label="Menú" data-icon="menu"></button><a href="#inicio" aria-label="Valdez Perfumería"><img class="logo" src="Valdez.svg" alt="Valdez Perfumería"></a>
+<nav><a href="#inicio" class="active">Inicio</a><a href="#catalogo" data-cat="T">Catálogo</a><a href="#catalogo" data-cat="S">Protección solar</a><a href="#catalogo" data-cat="C">Corporal</a><a href="#catalogo" data-cat="P">Capilar</a></nav>
+<div class="actions"><button id="buscar" aria-label="Buscar" data-icon="search"></button><button id="favoritos" aria-label="Favoritos" data-icon="heart"></button><button id="bolsa" aria-label="Carrito"><span data-icon="bag"></span><b id="count">0</b></button></div></div></header>
+<main>
+<section id="hero" aria-label="Destacados" aria-roledescription="carrusel"><div class="stage"><div class="backdrop visible"></div><div class="backdrop"></div><div class="backdrop"></div><div id="scene"></div></div>
+<div class="wrap heroWrap"><div class="copy"><div class="eyebrow"><span data-icon="sun"></span><span id="tag"></span></div><h1></h1><p id="subtitle"></p><a id="cta" class="primary" href="#catalogo"></a></div>
+<div class="controls"><button data-icon="left" aria-label="Anterior" id="prev"></button><div id="dots"></div><button data-icon="right" aria-label="Siguiente" id="next"></button><button id="auto" aria-label="Pausar rotación"></button></div></div></section>
+<section id="catalogo" class="wrap"><div class="heading"><h2>Nuestro catálogo</h2><button class="outline" id="filter"><span data-icon="filter"></span>Filtros</button></div>
+<div id="cats"></div><div id="query" hidden><span data-icon="search"></span><input type="search" placeholder="Buscar por producto, marca o FPS…" aria-label="Buscar productos"><button data-icon="x" aria-label="Cerrar búsqueda"></button></div>
+<div id="params"></div><div id="grid"></div><button class="outline" id="more">Ver más productos</button></section>
+</main>
+<footer><div class="wrap"><img class="logo" src="Valdez.svg" alt="Valdez Perfumería"><a href="#inicio">Volver al inicio ↑</a><small>Diseñado por <strong>NG Software</strong></small></div></footer>
+<dialog id="modal"></dialog><div id="toast" role="status"></div><script src="config.js"></script><script src="productos.js"></script><script src="app.js"></script></body></html>
